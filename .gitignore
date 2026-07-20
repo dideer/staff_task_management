@@ -1,0 +1,11 @@
+# Flutter
+frontend/staff_task_manager/build/
+frontend/staff_task_manager/.dart_tool/
+frontend/staff_task_manager/.packages
+frontend/staff_task_manager/.metadata
+frontend/staff_task_manager/.idea/
+
+# Node
+backend/staff_api/node_modules/
+backend/staff_api/.env
+backend/staff_api/.DS_Store
